@@ -78,7 +78,7 @@ pyinstaller --onefile --add-binary "ffmpeg.exe;." --add-binary "ffprobe.exe;." m
 
 3. After building, the EXE will be located in the `dist` folder.
 
-4. You can now distribute the single EXE — no need to install Python or external binaries.
+4. You can now distribute the single EXE, no need to install Python or external binaries.
 
 ---
 
